@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    background-color: #34b3ab;
+}
+header{
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem;
+    display: flex;
+    font-family: "Mountains of Christmas", serif;
+}
+header h1 a{
+    text-decoration: none;
+    font-size: 40px;
+    color: #123a63;
+}
+header nav a{
+    text-decoration: none;
+    padding: 1rem;
+    font-size: 24px;
+    color: #123a63;
+}
+header nav a:hover{
+    color: #3277b3;
+    text-decoration: underline;
+}
