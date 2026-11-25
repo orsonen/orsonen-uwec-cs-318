@@ -33,7 +33,7 @@ header nav a:hover{
     height: auto;
     display: block;
     border-radius: 8px;
-    padding-left: 3rem;
+    padding-left: 5rem;
 }
 .about h2{
     color: #123a63;
@@ -41,4 +41,17 @@ header nav a:hover{
 }
 .about p{
     font-family: "Unkempt", cursive;
+}
+.ufo{
+    animation: bottomLeftToTopRight 5s ease-in-out forwards;
+}
+@keyframes bottomLeftToTopRight{
+    from{
+        bottom: 0;
+        transform: rotate(0)scale(1);
+    }
+    to{
+        bottom: 0%;
+        transform: rotate(180deg)scale(5);
+    }
 }

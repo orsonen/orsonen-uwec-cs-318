@@ -1,5 +1,6 @@
 body{
     margin: 0;
+    padding: 0;
     background-color: #34b3ab;
 }
 header{
@@ -23,4 +24,14 @@ header nav a{
 header nav a:hover{
     color: #3277b3;
     text-decoration: underline;
+}
+main{
+    background-image: url(Images/⋆❍｡˚･☾✧✶\ lena\ roth.jpg);
+    background-position: center;
+    background-size: cover;
+}
+main>img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
