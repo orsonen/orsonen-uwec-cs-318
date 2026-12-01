@@ -201,7 +201,7 @@ form{
     background-color: rgb(171,36,36);
 }
 .delete, .close{
-    transition background: 0.2s ease-in-out;
+    transition background: 0.2s ease-in-out;/*Move the : to after transition. It is okay if background is red*/
 }
 .delete, .close{
     position: absolute;
@@ -216,7 +216,7 @@ form{
 .add-button>span{
     color: #9a82e8;
     font-size: 1.25rem;
-    transition color: 0.2s ease-in-out;
+    transition color: 0.2s ease-in-out;/*Move : to after transition */
 }
 .add-button>span:hover{
     color: #3b325a;
