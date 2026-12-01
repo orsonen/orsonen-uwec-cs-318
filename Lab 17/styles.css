@@ -1,0 +1,87 @@
+body{
+    background-color: #fdf7e5;
+    margin: 0;
+    font-family:"Poppins", sans-serif; 
+}
+section img{
+    max-width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+    padding: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+header img{
+    width: 9rem;
+    display: block;
+}
+nav img{
+    width: 2rem;
+    position: absolute;
+    top: 2.5rem;
+    right: 11rem;
+}
+.hamburger{
+    width: 40px;
+}
+.hamburger hr{
+    margin: .75rem 0;
+    border: 1px solid white;
+}
+header nav a{
+    display: block;
+    color: #f0575c;
+    text-align: center;
+    text-decoration: none;
+    padding: 3rem;
+    border: 1px solid #f0575c;
+    position: relative;
+}
+.hamburger hr{
+    margin: 1.15rem -.75rem;
+    border: 3px solid #f0575c;
+    border-radius: 10px;
+}
+header nav{
+    left: -100%;
+    position: absolute;
+    width: 100%;
+    top: 10rem;
+}
+header nav.show{
+    left: 0;
+}
+header nav{
+    transition-property: left;
+    transition-duration: .5s;
+    transition-timing-function: ease-in-out;
+    background-color: #fff;
+}
+.hero{
+    color: #fff;
+    background-image: url(Images/background-image.png);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 40px;
+}
+.bakery img{
+    width: 20rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
+}
+.bakery div{
+    padding: 2rem;
+}
+.bakery h2{
+    color: #f0575c;
+}
+.bakery p{
+    color: #3b484a;
+}
