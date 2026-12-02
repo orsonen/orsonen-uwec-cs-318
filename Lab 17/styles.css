@@ -180,3 +180,109 @@ header nav{
 .goods h2{
     color: #fff;
 }
+.danish img{
+    width: 10rem;
+}
+.danish{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.macarons img{
+    width: 10rem;
+}
+.macarons{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.meringue img{
+    width: 10rem;
+}
+.meringue{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.peach-tart img{
+    width: 10rem;
+}
+.peach-tart{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.choco-tart img{
+    width: 10rem;
+}
+.choco-tart{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.fruit-tart img{
+    width: 10rem;
+}
+.fruit-tart{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.options{
+    color: #f0575c;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+form label{
+    color: #3b484a;
+    margin-top: 8px;
+}
+form button{
+    display: block;
+    background-color: #f0575c;
+    color: #fff;
+    border: none;
+    padding: 6px 100px;
+    margin-top: 8px;
+}
