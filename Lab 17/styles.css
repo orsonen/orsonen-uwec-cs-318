@@ -70,6 +70,13 @@ header nav{
     background-position: center;
     background-repeat: no-repeat;
     padding: 50px 40px;
+    margin: 0 auto;
+}
+.hero{
+    width: 90%;
+    padding: 20px;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 .bakery img{
     width: 20rem;
@@ -84,4 +91,92 @@ header nav{
 }
 .bakery p{
     color: #3b484a;
+}
+.bakery{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 10px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.coffee img{
+    width: 20rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
+}
+.coffee div{
+    padding: 2rem;
+}
+.coffee h2{
+    color: #f0575c;
+}
+.coffee p{
+    color: #3b484a;
+}
+.coffee{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+}
+.hours img{
+    width: 20rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
+}
+.hours div{
+    align-items: center;
+    gap: 12px;
+}
+.hours h2{
+    color: #f0575c;
+}
+.hours h3{
+    margin: 0;
+}
+.hours ul{
+    display: block;
+    float: right;
+}
+.hours{
+    width: 90%;
+    aspect-ratio: 1 / 1; 
+    padding: 8px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    justify-content: center;
+    box-shadow: 8px 8px 10px -2px #828282;
+
+}
+.goods img{
+    display: flex;
+    width: 2.5rem;
+    margin: 5px;
+    padding-top: 1rem;
+    justify-content: center;
+}
+.goods{
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    background-color: #f0575c;
+    box-shadow: 8px 8px 10px -2px #828282;
+    padding: 1rem 0;
+}
+.goods, img, h2{
+    align-items: flex-start;
+    justify-content:center;
+}
+.goods h2{
+    color: #fff;
 }
