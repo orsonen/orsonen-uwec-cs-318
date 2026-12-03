@@ -79,12 +79,12 @@ header nav{
     box-sizing: border-box;
 }
 .bakery img{
-    width: 20rem;
+    width: 15rem;
     padding-top: 2rem;
     padding-bottom: 0;
 }
 .bakery div{
-    padding: 2rem;
+    padding: 0;
 }
 .bakery h2{
     color: #f0575c;
@@ -103,12 +103,12 @@ header nav{
     box-shadow: 8px 8px 10px -2px #828282;
 }
 .coffee img{
-    width: 20rem;
+    width: 15rem;
     padding-top: 2rem;
     padding-bottom: 0;
 }
 .coffee div{
-    padding: 2rem;
+    padding: 0;
 }
 .coffee h2{
     color: #f0575c;
@@ -128,7 +128,7 @@ header nav{
     box-shadow: 8px 8px 10px -2px #828282;
 }
 .hours img{
-    width: 20rem;
+    width: 15rem;
     padding-top: 2rem;
     padding-bottom: 0;
 }
@@ -184,89 +184,57 @@ header nav{
     width: 10rem;
 }
 .danish{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
-    background-color: #fff;
-    justify-content: center;
-    box-shadow: 8px 8px 10px -2px #828282;
+   background-color: #fff;
+   box-shadow: 8px 8px 10px -2px #828282;
+   margin: 1.5rem;
 }
 .macarons img{
     width: 10rem;
 }
 .macarons{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
     background-color: #fff;
-    justify-content: center;
     box-shadow: 8px 8px 10px -2px #828282;
+    margin: 1.5rem;
 }
 .meringue img{
     width: 10rem;
 }
 .meringue{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
     background-color: #fff;
-    justify-content: center;
     box-shadow: 8px 8px 10px -2px #828282;
+    margin: 1.5rem;
 }
 .peach-tart img{
     width: 10rem;
 }
 .peach-tart{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
     background-color: #fff;
-    justify-content: center;
     box-shadow: 8px 8px 10px -2px #828282;
+    margin: 1.5rem;
 }
 .choco-tart img{
     width: 10rem;
 }
 .choco-tart{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
-    background-color: #fff;
-    justify-content: center;
+    background-color:#fff ;
     box-shadow: 8px 8px 10px -2px #828282;
+    margin: 1.5rem;
 }
 .fruit-tart img{
     width: 10rem;
 }
 .fruit-tart{
-    width: 90%;
-    aspect-ratio: 1 / 1; 
-    padding: 8px;
-    margin: 0 auto;
-    margin-top: 2rem;
-    box-sizing: border-box;
     background-color: #fff;
-    justify-content: center;
     box-shadow: 8px 8px 10px -2px #828282;
+    margin: 1.5rem;
 }
 .options{
     color: #f0575c;
     text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
 }
 form{
     display: flex;
@@ -283,6 +251,6 @@ form button{
     background-color: #f0575c;
     color: #fff;
     border: none;
-    padding: 6px 100px;
+    padding: 6px 80px;
     margin-top: 8px;
 }
