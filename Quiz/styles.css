@@ -3,16 +3,25 @@ body{
     background-color: coral;
     overflow: hidden;
 }
-.dot{
+.square{
     background-color: white;
-    position: absolute;
-    top:50%;
-    left:0;
     height:5rem;
     width:5rem;
-    border-radius:2.5rem;
-    animation-name:move;
-    animation-duration:5s;
-    animation-direction: normal;
-    animation-iteration-count: infinite;
+    position: absolute;
+    left:48%;
+    top:48%;
+    animation: spinAndPulse 3s infinite;
+}
+@keyframes spinAndPulse {
+  0% {
+    transform: rotate(0deg) scale(2);
+  }
+  50% {
+    /* Spins backward (counterclockwise) and gets smaller */
+    transform: rotate(500deg) scale(1);
+  }
+  100% {
+    /* Spins forward (clockwise) and gets bigger */
+    transform: rotate(0deg) scale(2);
+  }
 }
