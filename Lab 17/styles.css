@@ -293,7 +293,100 @@ footer{
     .hamburger{
         display: none;
     }
-    nav{
-        justify-content: flex-start;
+    header nav{
+        display:flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        background: transparent;
+        padding-right: 2rem;
+    }
+    header nav a{
+        border: none;
+    }
+    nav img{
+        width: 3rem;
+        position: absolute;
+        top: 1.5rem;
+        left: 6rem;
+    }
+    .hero{
+        width: 60%;
+        padding: 20px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    .hero{
+        color: #fff;
+        background-image: url(Images/background-image.png);
+        background-size: 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 90px 90px;
+        margin: 0 auto;
+}
+    header img{
+        padding: 1rem;
+    }
+    .bakery{
+        width: 60%;
+        font-size: 14px;
+        padding: 2rem;
+    }
+    .bakery img{
+        width: 33%;
+        float:left;
+        padding: 2rem;
+    }
+    .coffee{
+        width: 60%;
+        font-size: 14px;
+        padding: 2rem;
+    }
+    .coffee img{
+        width: 33%;
+        float: left;
+        padding: 2rem;
+    }
+    .hours{
+        width: 60%;
+        font-size: 14px;
+        padding: 2rem;
+    }
+    .hours img{
+        width: 33%;
+        float: left;
+        padding: 2rem;
+    }
+    .goods{
+        width: 60%;
+    }
+    .danish{
+        padding: .5rem;
+    }
+    .macarons{
+        padding: .5rem;
+        margin-bottom: 1rem;
+    }
+    .choco-tart{
+        padding: .5rem;
+    }
+    .peach-tart{
+        padding: .5rem ;
+    }
+    .meringue{
+        padding: .5rem;
+        margin-bottom: 1rem;
+    }
+    .fruit-tart{
+        padding: .5rem;
+    }
+    .options{
+        width: 60%;
+        text-align: center;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, auto);
+        margin: 0 auto;
     }
 }
