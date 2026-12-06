@@ -133,18 +133,15 @@ header nav{
     padding-bottom: 0;
 }
 .hours div{
-    align-items: center;
-    gap: 12px;
+    display: flex;
+    gap: 100px;
 }
 .hours h2{
     color: #f0575c;
 }
-.hours h3{
+div ul{
     margin: 0;
-}
-.hours ul{
-    display: block;
-    float: right;
+    padding-left: 20px;
 }
 .hours{
     width: 90%;
@@ -156,7 +153,6 @@ header nav{
     background-color: #fff;
     justify-content: center;
     box-shadow: 8px 8px 10px -2px #828282;
-
 }
 .goods img{
     display: flex;
@@ -172,6 +168,7 @@ header nav{
     background-color: #f0575c;
     box-shadow: 8px 8px 10px -2px #828282;
     padding: 1rem 0;
+    margin-top: 2rem;
 }
 .goods, img, h2{
     align-items: flex-start;
@@ -184,9 +181,11 @@ header nav{
     width: 10rem;
 }
 .danish{
-   background-color: #fff;
-   box-shadow: 8px 8px 10px -2px #828282;
-   margin: 1.5rem;
+    background-color: #fff;
+    box-shadow: 8px 8px 10px -2px #828282;
+    margin-top: 1rem;
+    margin-left: 1.5rem;
+    width: 85%;
 }
 .macarons img{
     width: 10rem;
@@ -194,7 +193,9 @@ header nav{
 .macarons{
     background-color: #fff;
     box-shadow: 8px 8px 10px -2px #828282;
-    margin: 1.5rem;
+    margin-top: 1rem;
+    margin-left: .75rem;
+    width: 85%;
 }
 .meringue img{
     width: 10rem;
@@ -202,7 +203,12 @@ header nav{
 .meringue{
     background-color: #fff;
     box-shadow: 8px 8px 10px -2px #828282;
-    margin: 1.5rem;
+    margin-top: 1rem;
+    margin-left: 1.5rem;
+    width: 85%;
+}
+.meringue h3{
+    line-height: 1.1;
 }
 .peach-tart img{
     width: 10rem;
@@ -210,15 +216,26 @@ header nav{
 .peach-tart{
     background-color: #fff;
     box-shadow: 8px 8px 10px -2px #828282;
-    margin: 1.5rem;
+    margin-top: 1rem;
+    margin-left: .75rem;
+    width: 85%;
+}
+.peach-tart h3{
+    line-height: 1.1;
 }
 .choco-tart img{
     width: 10rem;
 }
 .choco-tart{
-    background-color:#fff ;
+    background-color: #fff;
     box-shadow: 8px 8px 10px -2px #828282;
-    margin: 1.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: 1.5rem;
+    width: 85%;
+}
+.choco-tart h3{
+    line-height: 1.1;
 }
 .fruit-tart img{
     width: 10rem;
@@ -226,7 +243,13 @@ header nav{
 .fruit-tart{
     background-color: #fff;
     box-shadow: 8px 8px 10px -2px #828282;
-    margin: 1.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: .75rem;
+    width: 85%;
+}
+.fruit-tart h3{
+    line-height: 1.1;
 }
 .options{
     color: #f0575c;
@@ -240,11 +263,16 @@ form{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
 }
 form label{
     color: #3b484a;
     margin-top: 8px;
+    white-space: nowrap;
+}
+form input{
+    width: 80px;          
+    padding: 4px 8px;      
+    flex: 1;
 }
 form button{
     display: block;
@@ -252,5 +280,15 @@ form button{
     color: #fff;
     border: none;
     padding: 6px 80px;
-    margin-top: 8px;
+    margin-top: 10px;
+}
+footer{
+    background-color: #24ac92;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 1rem;
 }
