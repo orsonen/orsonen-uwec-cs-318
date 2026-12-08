@@ -86,7 +86,7 @@ nav{
     justify-items: center;
     gap: 20px;
     max-width: 2000px;
-    max-width: 0 auto;
+    max-width: 0 auto;/*I think you wanted this to be margin not max-width*/
     margin-top: -10rem;
     padding-top: 10rem;
     padding-bottom: 1rem;
@@ -196,4 +196,4 @@ footer{
     font-size: 15px;
     margin-top: 2rem;
 }
-
+/*looks great on desktop but needs a media query for mobile. If you add flex-wrap:wrap; to .flex-container, .our-story, and then display:block; to .page-layout. Your content will not flow off the page. Also if you update the margin on the images to auto it will center them on the page. 
