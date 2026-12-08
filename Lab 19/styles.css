@@ -170,13 +170,13 @@ footer{
         text-decoration: underline;
     }
     .social{
-        padding: right 2rem;
+        padding: right 2rem;/*padding-right:2rem;*/
     }
     h1{
         margin-left: -16rem;
     }
     .call-to-action{
-        padding: 20rem calc((100% - 900px)/2)5rem;
+        padding: 20rem calc((100% - 900px)/2) 5rem;
     }
     .call-to-action h2{
         font-size: 5rem;
