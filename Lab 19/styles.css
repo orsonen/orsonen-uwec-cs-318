@@ -170,7 +170,7 @@ footer{
         text-decoration: underline;
     }
     .social{
-        padding: right 2rem;/*padding-right:2rem;*/
+        padding-right: 2rem;
     }
     h1{
         margin-left: -16rem;
